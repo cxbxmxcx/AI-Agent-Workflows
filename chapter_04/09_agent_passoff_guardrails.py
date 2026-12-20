@@ -46,7 +46,7 @@ async def research_plan_guardrail(
     )
     return GuardrailFunctionOutput(
         output_info=result.final_output,
-        tripwire_triggered=result.final_output.is_sufficiently_detailed,
+        tripwire_triggered=(not result.final_output.is_sufficiently_detailed),
     )
 
 
