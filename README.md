@@ -4,6 +4,8 @@
 
 This repository contains the sample code for the book *AI Agents in Action, Second Edition* (Manning). The code demonstrates how to build and run AI agents with the OpenAI Agents SDK and the Model Context Protocol (MCP).
 
+> **Free video courses:** [AI Agents Explained for Students](https://micheal-lanham.com/courses/ai-agents-explained-for-students/) (starts 1 January 2027) and [Learn AI Filmmaking](https://micheal-lanham.com/courses/learn-ai-filmmaking/), on YouTube at [The Bearded AI Guy](https://www.youtube.com/@bearded-ai-guy).
+
 ## Setup Instructions
 
 ### 1. Clone the Repository
